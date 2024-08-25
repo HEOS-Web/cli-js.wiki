@@ -1,4 +1,4 @@
-# System Commands
+# System
 
 ## Basic
 
@@ -14,7 +14,7 @@
 
 ### Reboot Speaker
 
-# Player Commands
+# Player
 
 ## Basic
 
@@ -24,7 +24,7 @@
 
 ### Get Player Info
 
-## Volume Commands
+## Volume
 
 ### Get Player Volume
 
@@ -78,7 +78,7 @@
 
 ### Get Quickselects
 
-# Group Commands
+# Group
 
 ## Basic
 
@@ -106,4 +106,4 @@
 
 ### Toggle Group Mute
 
-# Browse Commands
+# Browse
