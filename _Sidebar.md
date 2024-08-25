@@ -1,0 +1,7 @@
+1. [Constants](https://github.com/HEOS-Web/cli-js/wiki/Constants)
+2. [Commands](https://github.com/HEOS-Web/cli-js/wiki/Commands)
+3. [Events](https://github.com/HEOS-Web/cli-js/wiki/Events)
+    1. [Player / Group Events](https://github.com/HEOS-Web/cli-js/wiki/Events#player--group-events)
+    2. [Playback Events](https://github.com/HEOS-Web/cli-js/wiki/Events#playback-events)
+    3. [Other Events](https://github.com/HEOS-Web/cli-js/wiki/Events#other-events)
+4. [Error Codes](https://github.com/HEOS-Web/cli-js/wiki/Error%20Codes)
