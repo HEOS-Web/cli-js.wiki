@@ -2,17 +2,53 @@
 
 ## Basic
 
-### Receive Events
+### receiveEvents(receive)
+(De-)activate sending of unsolicited events by the HEOS system
 
-### Check Account
+|Parameter|Type|Description|
+|---|---|---|
+|receive|boolean|If events should be sent by the HEOS system or not
 
-### Sign In
+#### HEOS command
+`system/register_for_change_events` 
 
-### Sign Out
+### checkAccount()
+Check for a logged in HEOS account
 
-### Send Heart Beat
+#### Returns
+Username, if logged in, null otherwise
+
+#### HEOS command
+`system/check_account`
+
+### signIn(username, password)
+Sign in with the given username and password combination
+
+|Parameter|Type|Description|
+|---|---|---|
+|username|string|The username
+|password|string|The password for the given username
+
+#### HEOS command
+`system/sign_in`
+
+### signOut()
+Sign out from the current HEOS account
+
+#### HEOS command
+`system/sign_out`
+
+### sendHeartBeat()
+Sends a heart beat to the HEOS system
+
+#### HEOS command
+`system/heart_beat`
 
 ### Reboot Speaker
+Reboots the HEOS device currently connected to
+
+#### HEOS command
+`system/reboot`
 
 # Player
 
@@ -107,3 +143,39 @@
 ### Toggle Group Mute
 
 # Browse
+
+## Music Sources
+
+### Get Music Sources
+
+### Get Source Info
+
+### Retrieve Metadata
+
+### Set Service Option
+
+## Browsing
+
+### Browse
+
+### Get Search Criteria
+
+### Search
+
+## Playback
+
+### Play Station
+
+### Play Preset
+
+### Play Input
+
+### Play URL
+
+### Add to Queue
+
+## Playlists
+
+### Rename Playlist
+
+### Delete Playlist
