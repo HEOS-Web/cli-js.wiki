@@ -1,5 +1,13 @@
 # System
 
+1. [Basic](https://github.com/HEOS-Web/cli-js/wiki/Commands#basic)
+    1. [receiveEvents(receive)](https://github.com/HEOS-Web/cli-js/wiki/Commands#receiveeventsreceive)
+    2. [checkAccount()](https://github.com/HEOS-Web/cli-js/wiki/Commands#checkaccount)
+    3. [signIn(username,password)](https://github.com/HEOS-Web/cli-js/wiki/Commands#signinusername-password)
+    4. [signOut()](https://github.com/HEOS-Web/cli-js/wiki/Commands#signout)
+    5. [sendHeartBeat()](https://github.com/HEOS-Web/cli-js/wiki/Commands#sendheartbeat)
+    6. [rebootSpeaker()](https://github.com/HEOS-Web/cli-js/wiki/Commands#rebootspeaker)
+
 ## Basic
 
 ### receiveEvents(receive)
@@ -9,17 +17,14 @@
 |---|---|---|
 |receive|boolean|If events should be sent by the HEOS system or not
 
-#### HEOS command
-`system/register_for_change_events` 
+_HEOS command:_ `system/register_for_change_events` 
 
 ### checkAccount()
 Check for a logged in HEOS account
 
-#### Returns
-Username, if logged in, null otherwise
+**Returns:** Username, if logged in, null otherwise
 
-#### HEOS command
-`system/check_account`
+_HEOS command:_ `system/check_account`
 
 ### signIn(username, password)
 Sign in with the given username and password combination
@@ -29,28 +34,30 @@ Sign in with the given username and password combination
 |username|string|The username
 |password|string|The password for the given username
 
-#### HEOS command
-`system/sign_in`
+_HEOS command:_ `system/sign_in`
 
 ### signOut()
 Sign out from the current HEOS account
 
-#### HEOS command
-`system/sign_out`
+_HEOS command:_ `system/sign_out`
 
 ### sendHeartBeat()
 Sends a heart beat to the HEOS system
 
-#### HEOS command
-`system/heart_beat`
+_HEOS command:_ `system/heart_beat`
 
-### Reboot Speaker
+### rebootSpeaker()
 Reboots the HEOS device currently connected to
 
-#### HEOS command
-`system/reboot`
+_HEOS command:_ `system/reboot`
 
 # Player
+
+1. [Basic](https://github.com/HEOS-Web/cli-js/wiki/Commands#basic-1)
+2. [Volume](https://github.com/HEOS-Web/cli-js/wiki/Commands#volume)
+3. [Volume](https://github.com/HEOS-Web/cli-js/wiki/Commands#playback)
+4. [Volume](https://github.com/HEOS-Web/cli-js/wiki/Commands#queues)
+5. [Quickselects](https://github.com/HEOS-Web/cli-js/wiki/Commands#quickselects)
 
 ## Basic
 
