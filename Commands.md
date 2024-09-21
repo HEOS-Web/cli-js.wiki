@@ -55,8 +55,8 @@ _HEOS command:_ `system/reboot`
 
 1. [Basic](https://github.com/HEOS-Web/cli-js/wiki/Commands#basic-1)
 2. [Volume](https://github.com/HEOS-Web/cli-js/wiki/Commands#volume)
-3. [Volume](https://github.com/HEOS-Web/cli-js/wiki/Commands#playback)
-4. [Volume](https://github.com/HEOS-Web/cli-js/wiki/Commands#queues)
+3. [Playback](https://github.com/HEOS-Web/cli-js/wiki/Commands#playback)
+4. [Queues](https://github.com/HEOS-Web/cli-js/wiki/Commands#queues)
 5. [Quickselects](https://github.com/HEOS-Web/cli-js/wiki/Commands#quickselects)
 
 ## Basic
